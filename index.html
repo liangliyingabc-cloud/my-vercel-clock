@@ -1,60 +1,53 @@
-{\rtf1\ansi\ansicpg936\cocoartf2822
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个 Vercel 网页</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px 50px;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px 0 rgba(31, 135, 234, 0.37);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        h1 { margin-bottom: 10px; font-size: 2em; }
+        #clock { font-size: 3.5em; font-weight: bold; font-variant-numeric: tabular-nums; }
+        .footer { margin-top: 20px; font-size: 0.9em; opacity: 0.8; }
+    </style>
+</head>
+<body>
 
-\f0\fs24 \cf0 <!DOCTYPE html>\
-<html lang="zh-CN">\
-<head>\
-    <meta charset="UTF-8">\
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
-    <title>\uc0\u25105 \u30340 \u31532 \u19968 \u20010  Vercel \u32593 \u39029 </title>\
-    <style>\
-        body \{\
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\
-            color: white;\
-            height: 100vh;\
-            display: flex;\
-            flex-direction: column;\
-            justify-content: center;\
-            align-items: center;\
-            margin: 0;\
-        \}\
-        .container \{\
-            text-align: center;\
-            background: rgba(255, 255, 255, 0.1);\
-            padding: 30px 50px;\
-            border-radius: 15px;\
-            box-shadow: 0 8px 32px 0 rgba(31, 135, 234, 0.37);\
-            backdrop-filter: blur(4px);\
-            border: 1px solid rgba(255, 255, 255, 0.18);\
-        \}\
-        h1 \{ margin-bottom: 10px; font-size: 2em; \}\
-        #clock \{ font-size: 3.5em; font-weight: bold; font-variant-numeric: tabular-nums; \}\
-        .footer \{ margin-top: 20px; font-size: 0.9em; opacity: 0.8; \}\
-    </style>\
-</head>\
-<body>\
-\
-    <div class="container">\
-        <h1>\uc0\u27426 \u36814 \u26469 \u21040 \u25105 \u30340  Vercel \u35797 \u39564 \u31449 \u28857 </h1>\
-        <div id="clock">00:00:00</div>\
-        <div class="footer">\uc0\u39537 \u21160 \u33258  GitHub & Vercel</div>\
-    </div>\
-\
-    <script>\
-        function updateClock() \{\
-            const now = new Date();\
-            const hours = String(now.getHours()).padStart(2, '0');\
-            const minutes = String(now.getMinutes()).padStart(2, '0');\
-            const seconds = String(now.getSeconds()).padStart(2, '0');\
-            document.getElementById('clock').textContent = `$\{hours\}:$\{minutes\}:$\{seconds\}`;\
-        \}\
-        setInterval(updateClock, 1000);\
-        updateClock(); // \uc0\u31435 \u21363 \u25191 \u34892 \u19968 \u27425 \
-    </script>\
-</body>\
-</html>}
+    <div class="container">
+        <h1>欢迎来到我的 Vercel 试验站点</h1>
+        <div id="clock">00:00:00</div>
+        <div class="footer">驱动自 GitHub & Vercel</div>
+    </div>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            document.getElementById('clock').textContent = `${hours}:${minutes}:${seconds}`;
+        }
+        setInterval(updateClock, 1000);
+        updateClock(); // 立即执行一次
+    </script>
+</body>
+</html>
